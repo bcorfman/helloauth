@@ -4,10 +4,13 @@ version = "0.1.0"
 description = "Testing out auth/auth mechanics with FastAPI and supporting libraries"
 authors = [{name = "Brandon Corfman", email = "h9tbgnbbk@privaterelay.appleid.com"}]
 dependencies = [
+    "fastapi>=0.112.1",
+    "fief-client[fastapi]>=0.19.0",
+    "uvicorn>=0.30.6",
 ]
 license = "MIT"
 readme = "README.md"
-requires-python = ">= 3.12"
+requires-python = ">= 3.10"
 
 [tool.rye]
 managed = true
